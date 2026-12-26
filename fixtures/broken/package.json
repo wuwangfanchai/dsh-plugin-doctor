@@ -1,0 +1,1 @@
+{"name":"bad-demo","version":"bad","type":"module","main":"lib/index.js","files":["lib"],"dsh":{"bundle":{"patch":"./patch.yml"}},"peerDependencies":{"@deepseek-ai/dsh-tools":"invalid"}}

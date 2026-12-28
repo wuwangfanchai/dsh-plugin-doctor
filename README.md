@@ -1,6 +1,6 @@
-# Plugin Doctor 1.0.1
+# Plugin Doctor 1.0.2
 
-[MITNC-1.0](LICENSE) · [下载 v1.0.1](https://github.com/wuwangfanchai/dsh-plugin-doctor/releases/tag/v1.0.1)
+[MITNC-1.0](LICENSE) · [下载 v1.0.2](https://github.com/wuwangfanchai/dsh-plugin-doctor/releases/tag/v1.0.2)
 
 [English](README.en.md) · [架构与数据流](ARCHITECTURE.md) · [Agent 指南](AGENTS.md) · [工具参数](tool.json) · [规则索引](RULES.md)
 
@@ -16,10 +16,10 @@
 
 ## 在 DSH 中使用
 
-使用 Node 24.22.3、pnpm 11.28.5 和 DSH 0.3.0-rc.4 测试。进入 tgz 所在目录，在 PowerShell 运行以下命令，重启对应实例。headless 用户将 web 替换成 headless。保留安装包在固定位置。
+支持 DSH 0.3.0-rc.3、0.3.0-rc.4 和 0.4.0-rc.1。进入 tgz 所在目录，在 PowerShell 运行以下命令，重启对应实例。headless 用户将 web 替换成 headless。保留安装包在固定位置。
 
 ~~~powershell
-$pkg = (Resolve-Path .\dsh-plugin-doctor-1.0.1.tgz).Path
+$pkg = (Resolve-Path .\dsh-plugin-doctor-1.0.2.tgz).Path
 dsh plugin --profile web add $pkg
 ~~~
 
@@ -58,7 +58,7 @@ node src/cli.js ../my-plugin --archive ../my-plugin.tgz --out static.json
 npm install --prefix ../host3 @deepseek-ai/dsh@0.3.0-rc.3
 npm install --prefix ../host4 @deepseek-ai/dsh@0.3.0-rc.4
 npm pack
-node src/cli.js . --trusted --host ../host3 --host ../host4 --archive ./dsh-plugin-doctor-1.0.1.tgz --expect plugin_doctor --out matrix.json
+node src/cli.js . --trusted --host ../host3 --host ../host4 --archive ./dsh-plugin-doctor-1.0.2.tgz --expect plugin_doctor --out matrix.json
 ~~~
 
 只测一个版本时保留一个 --host。多个工具重复指定 --expect。未指定时从直接调用 defineTool 的静态字符串中推断，推断为空时不会误报成功。未提供 --archive 时用 npm-packlist 和 tar 生成临时包，不触发生命周期脚本。--out 仅新建文件。

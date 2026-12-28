@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-doctor",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "type": "module",
   "license": "SEE LICENSE IN LICENSE",
   "description": "DSH bundle diagnostics, real registration smoke tests and host compatibility matrix",
@@ -36,7 +36,7 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.2.1",
-    "@deepseek-ai/dsh-tools": ">=0.3.0-rc.3 <0.3.0"
+    "@deepseek-ai/dsh-tools": ">=0.3.0-rc.3 <0.3.0 || 0.4.0-rc.1"
   },
   "devDependencies": {
     "@deepseek-ai/cordis": "4.2.1",
